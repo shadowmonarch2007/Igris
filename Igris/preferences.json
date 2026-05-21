@@ -1,0 +1,9 @@
+{
+    "default_browser": "firefox",
+    "default_terminal": "gnome-terminal",
+    "default_editor": "code",
+    "weather_location": "London",
+    "temperature_unit": "celsius",
+    "voice_speed": 150,
+    "voice_volume": 1.0
+}
